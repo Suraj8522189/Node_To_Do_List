@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            /* background: blanchedalmond; */
+            background: url("bg.jpg");
+            width: 99%;
+            height: 100%;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover; 
+
+          
+        }
+
+        h1 {
+            color: #f40606;
+            margin-bottom: 20px;
+        }
+
+        .f1 {
+            background: #ffffff;
+            padding: 20px;
+            width: 350px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .f2{
+            background: #ffffff;
+            padding: 20px;
+            width: 750px; 
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        textarea {
+            width: 95%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+        }
+
+        button {
+            background: #007bff;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        pre {
+            text-align: left;
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+
+<body>
+   <center>
+
+<h1>TO DO LIST</h1>
+
+<form class="f1" action="/add" method="get">
+    <input type="text" placeholder="Enter Tasks" name="task">
+    <input type="date" name="date">
+    <textarea placeholder="Description" name="dis"></textarea>
+    <button type="submit">Task Add</button>
+</form>
+
+<form class="f2" action="/delete" method="get">
+    
+    <pre>{{DATA}}</pre>
+    <button type="submit">Delete Task</button>
+    
+</form>
+
+
+</center>
+</body>
+</html>
